@@ -1,0 +1,151 @@
+﻿employee_id,full_name,gender,department,job_title,hire_date,tenure_years,salary,performance_score,work_location,is_active
+E0001,Nour Fathy,Female,Sales,Account Manager,2018-12-26,7.9,23500.0,3.0,Alexandria,Yes
+E0002,Hassan Nasser,Female,HR,Recruiter,2018-06-05,8.5,17500.0,1.0,Cairo,Yes
+E0003,Omar Fathy,Male,IT,Data Analyst,2024-02-03,2.8,39000.0,3.0,Hurghada,Yes
+E0004,Mona Saad,Male,IT,Developer,2023-07-24,3.4,38000.0,2.0,Hurghada,Yes
+E0005,Hassan Samir,Male,IT,Sysadmin,2023-06-05,3.5,19500.0,5.0,Cairo,Yes
+E0006,Dina Adel,Male,IT,Developer,2019-04-08,7.7,22000.0,5.0,Alexandria,Yes
+E0007,Salma Adel,Female,Finance,Auditor,2019-11-30,7.0,18000.0,4.0,Remote,Yes
+E0008,Mahmoud Ibrahim,Female,HR,Recruiter,2018-01-15,8.9,25370.0,3.0,Cairo,Yes
+E0009,Mohamed Khaled,Male,IT,Developer,2022-04-08,4.7,10500.0,3.0,Cairo,Yes
+E0010,Karim Zaki,Female,Finance,Accountant,2024-08-14,2.3,27500.0,5.0,Hurghada,Yes
+E0011,Mahmoud Adel,Female,Sales,Sales Rep,2021-10-13,5.1,25500.0,,Hurghada,Yes
+E0012,Hassan Nasser,Male,Operations,Coordinator,2018-04-02,8.7,26500.0,3.0,Remote,Yes
+E0013,Nour Saad,Male,Sales,Account Manager,2022-03-16,4.7,26500.0,3.0,Remote,No
+E0014,Sara Adel,Male,IT,Sysadmin,2020-11-17,6.0,36500.0,3.0,Alexandria,Yes
+E0015,Mohamed Adel,Female,Sales,Sales Rep,2022-01-12,4.9,35500.0,3.0,Alexandria,Yes
+E0016,Nour Hassan,Female,IT,Data Analyst,2021-01-22,5.9,34000.0,1.0,Remote,Yes
+E0017,Heba Fathy,Male,Operations,Supervisor,2023-11-20,3.0,29500.0,4.0,Cairo,Yes
+E0018,Mohamed Adel,Male,HR,Hr Manager,2023-06-21,3.5,25370.0,1.0,Hurghada,Yes
+E0019,Aya Saad,Female,Finance,Auditor,2022-09-17,4.2,17500.0,3.0,Hurghada,Yes
+E0020,Karim Fathy,Male,HR,Recruiter,2019-10-09,7.2,29000.0,1.0,Hurghada,Yes
+E0021,Hassan Khaled,Male,IT,Data Analyst,2022-10-16,4.1,15500.0,1.0,Alexandria,Yes
+E0022,Hassan Fathy,Male,Sales,Account Manager,2023-09-23,3.2,24833.0,2.0,Remote,Yes
+E0023,Mohamed Adel,Female,IT,Developer,2022-03-03,4.8,10000.0,5.0,Remote,Yes
+E0024,Mona Khaled,Female,HR,Recruiter,2018-03-25,8.7,20500.0,2.0,Hurghada,Yes
+E0025,Dina Adel,Male,Sales,Sales Rep,2024-07-28,2.3,28500.0,5.0,Cairo,Yes
+E0026,Mohamed Khaled,Male,Operations,Supervisor,2023-03-01,3.8,27500.0,4.0,Alexandria,Yes
+E0027,Mohamed Adel,Female,IT,Unknown,2020-07-23,6.4,35000.0,2.0,Alexandria,Yes
+E0028,Hassan Hassan,Female,Operations,Supervisor,2020-09-12,6.2,38000.0,4.0,Remote,Yes
+E0029,Heba Nasser,Female,IT,Developer,2018-08-11,8.3,19000.0,5.0,Remote,Yes
+E0030,Mahmoud Ibrahim,Female,Operations,Supervisor,2022-05-06,4.6,13500.0,3.0,Remote,Yes
+E0031,Mohamed Ibrahim,Female,HR,Recruiter,2018-01-09,8.9,31500.0,1.0,Remote,Yes
+E0032,Sara Fathy,Female,Sales,Account Manager,2023-09-11,3.2,18500.0,1.0,Remote,Yes
+E0033,Youssef Zaki,Female,IT,Developer,2022-03-03,4.8,32500.0,3.0,Alexandria,Yes
+E0034,Mona Fathy,Female,Operations,Coordinator,2024-04-09,2.7,31500.0,1.0,Alexandria,Yes
+E0035,Mahmoud Adel,Male,Operations,Supervisor,2021-09-03,5.2,18000.0,4.0,Cairo,Yes
+E0036,Hassan Hassan,Male,Finance,Accountant,2020-06-29,6.4,36500.0,3.0,Remote,Yes
+E0037,Mahmoud Saad,Male,Finance,Auditor,2020-08-11,6.3,11500.0,1.0,Remote,Yes
+E0038,Heba Nasser,Male,HR,Hr Manager,2021-08-06,5.3,38000.0,2.0,Hurghada,Yes
+E0039,Salma Samir,Female,IT,Sysadmin,2019-12-16,7.0,16500.0,5.0,Hurghada,Yes
+E0040,Youssef Zaki,Male,Operations,Unknown,2021-07-10,5.4,15000.0,2.0,Alexandria,Yes
+E0041,Heba Khaled,Male,Finance,Auditor,2021-05-17,5.5,28000.0,5.0,Hurghada,Yes
+E0042,Sara Zaki,Male,Finance,Accountant,2023-07-15,3.4,14500.0,1.0,Cairo,Yes
+E0043,Salma Samir,Female,Operations,Coordinator,2023-09-29,3.2,19000.0,5.0,Remote,Yes
+E0044,Sara Ibrahim,Female,IT,Sysadmin,2020-07-30,6.3,23000.0,2.0,Hurghada,Yes
+E0045,Mona Hassan,Male,Finance,Auditor,2021-10-19,5.1,31500.0,1.0,Cairo,Yes
+E0046,Ahmed Samir,Female,IT,Sysadmin,2019-05-10,7.6,25500.0,3.0,Cairo,Yes
+E0047,Mona Fathy,Male,HR,Recruiter,2022-12-09,4.0,26000.0,2.0,Alexandria,Yes
+E0048,Sara Samir,Female,IT,Sysadmin,2024-03-11,2.7,37500.0,,Remote,Yes
+E0049,Youssef Fathy,Male,HR,Recruiter,2020-06-21,6.5,27500.0,4.0,Unknown,Yes
+E0050,Omar Saad,Female,HR,Hr Manager,2019-01-25,7.9,30000.0,5.0,Remote,Yes
+E0051,Hassan Khaled,Male,IT,Data Analyst,2022-01-02,4.9,39500.0,4.0,Hurghada,Yes
+E0052,Hassan Samir,Female,Operations,Coordinator,2019-09-24,7.2,20500.0,2.0,Alexandria,Yes
+E0053,Youssef Fathy,Female,Operations,Coordinator,2019-01-22,7.9,24431.0,3.0,Remote,Yes
+E0054,Aya Khaled,Female,Operations,Supervisor,2024-06-28,2.4,8000.0,3.0,Hurghada,Yes
+E0055,Nour Samir,Male,HR,Hr Manager,2024-03-11,2.7,14000.0,4.0,Remote,Yes
+E0056,Omar Ibrahim,Male,Sales,Account Manager,2022-11-25,4.0,19000.0,5.0,Hurghada,Yes
+E0057,Heba Nasser,Female,Finance,Auditor,2020-06-24,6.4,17500.0,1.0,Hurghada,No
+E0058,Mahmoud Saad,Female,Operations,Supervisor,2020-02-18,6.8,39000.0,1.0,Cairo,Yes
+E0059,Ahmed Ibrahim,Female,HR,Recruiter,2022-12-25,3.9,27500.0,,Hurghada,Yes
+E0060,Heba Adel,Female,Operations,Coordinator,2019-12-06,7.0,38500.0,1.0,Cairo,Yes
+E0061,Youssef Zaki,Male,Finance,Accountant,2019-09-21,7.2,11000.0,2.0,Hurghada,Yes
+E0062,Youssef Fathy,Male,HR,Hr Manager,2018-12-11,8.0,39000.0,2.0,Alexandria,Yes
+E0063,Sara Khaled,Female,IT,Developer,2021-05-14,5.6,27443.0,1.0,Hurghada,Yes
+E0064,Karim Ibrahim,Female,IT,Sysadmin,2019-04-14,7.6,39000.0,1.0,Hurghada,Yes
+E0065,Ahmed Adel,Female,HR,Hr Manager,2021-12-07,5.0,33000.0,2.0,Alexandria,Yes
+E0066,Mona Zaki,Unknown,Sales,Account Manager,2018-10-25,8.1,38000.0,3.0,Hurghada,Yes
+E0067,Omar Hassan,Male,Sales,Account Manager,2022-07-28,4.4,23500.0,5.0,Cairo,Yes
+E0068,Hassan Hassan,Male,IT,Data Analyst,2022-02-20,4.8,27443.0,,Hurghada,Yes
+E0069,Aya Fathy,Female,Sales,Sales Rep,2019-06-21,7.5,24833.0,4.0,Cairo,Yes
+E0070,Hassan Saad,Female,Finance,Accountant,2018-03-31,8.7,29500.0,1.0,Hurghada,Yes
+E0071,Youssef Hassan,Female,IT,Data Analyst,2018-11-20,8.0,18000.0,1.0,Cairo,Yes
+E0072,Ahmed Adel,Male,IT,Sysadmin,2021-05-09,5.6,33000.0,5.0,Remote,Yes
+E0073,Nour Saad,Female,IT,Data Analyst,2019-04-28,7.6,36000.0,4.0,Cairo,Yes
+E0074,Hassan Khaled,Female,Sales,Account Manager,2020-07-23,6.4,32000.0,,Alexandria,Yes
+E0075,Ahmed Saad,Female,IT,Developer,2024-07-29,2.3,17500.0,4.0,Remote,Yes
+E0076,Karim Samir,Male,Operations,Supervisor,2021-02-05,5.8,17500.0,,Hurghada,Yes
+E0077,Ahmed Nasser,Male,IT,Developer,2024-04-16,2.6,36000.0,,Remote,Yes
+E0078,Dina Ibrahim,Female,IT,Data Analyst,2019-02-24,7.8,9000.0,4.0,Alexandria,Yes
+E0079,Mohamed Hassan,Male,HR,Recruiter,2023-04-23,3.6,22000.0,1.0,Cairo,Yes
+E0080,Mona Zaki,Male,Operations,Coordinator,2020-03-07,6.7,26500.0,4.0,Remote,No
+E0081,Omar Adel,Male,Finance,Accountant,2024-07-28,2.3,34000.0,3.0,Hurghada,Yes
+E0082,Hassan Ibrahim,Female,IT,Sysadmin,2019-02-16,7.8,25500.0,4.0,Alexandria,Yes
+E0083,Hassan Hassan,Female,HR,Hr Manager,2024-06-10,2.5,28500.0,3.0,Alexandria,Yes
+E0084,Mohamed Zaki,Female,Operations,Supervisor,2018-12-17,8.0,22500.0,,Cairo,Yes
+E0085,Aya Zaki,Female,Finance,Unknown,2023-09-15,3.2,31500.0,2.0,Remote,Yes
+E0086,Mona Khaled,Female,Operations,Supervisor,2021-01-26,5.9,24000.0,5.0,Hurghada,Yes
+E0087,Heba Samir,Male,HR,Recruiter,2024-02-22,2.8,24000.0,2.0,Alexandria,Yes
+E0088,Hassan Saad,Male,Finance,Accountant,2020-03-05,6.7,27000.0,,Hurghada,Yes
+E0089,Heba Nasser,Male,Sales,Sales Rep,2023-12-06,3.0,33000.0,4.0,Remote,Yes
+E0090,Heba Zaki,Female,HR,Hr Manager,2022-03-15,4.7,33500.0,,Remote,Yes
+E0091,Mahmoud Zaki,Female,HR,Hr Manager,2022-05-19,4.5,10000.0,1.0,Hurghada,Yes
+E0092,Mahmoud Adel,Female,IT,Data Analyst,2024-04-06,2.7,38000.0,3.0,Hurghada,Yes
+E0093,Dina Samir,Male,Operations,Coordinator,2022-02-18,4.8,13500.0,2.0,Remote,Yes
+E0094,Aya Ibrahim,Male,Sales,Sales Rep,2021-10-10,5.1,22000.0,3.0,Alexandria,Yes
+E0095,Youssef Khaled,Female,Finance,Accountant,2018-12-03,8.0,35500.0,2.0,Remote,No
+E0096,Sara Nasser,Female,Sales,Sales Rep,2018-02-21,8.8,22500.0,4.0,Alexandria,No
+E0097,Mona Ibrahim,Female,HR,Hr Manager,2018-04-10,8.6,13500.0,2.0,Remote,Yes
+E0098,Ahmed Adel,Male,Finance,Accountant,2020-05-22,6.5,9000.0,5.0,Remote,Yes
+E0099,Aya Nasser,Male,Operations,Supervisor,2019-08-23,7.3,25000.0,3.0,Remote,Yes
+E0100,Mohamed Adel,Female,HR,Recruiter,2020-02-23,6.8,26500.0,5.0,Alexandria,Yes
+E0101,Karim Zaki,Male,IT,Developer,2023-08-14,3.3,29000.0,3.0,Remote,Yes
+E0102,Dina Zaki,Female,Finance,Auditor,2022-10-28,4.1,37500.0,4.0,Alexandria,Yes
+E0103,Dina Ibrahim,Male,IT,Sysadmin,2019-12-19,7.0,16000.0,2.0,Hurghada,Yes
+E0104,Heba Adel,Male,HR,Hr Manager,2023-07-13,3.4,36500.0,4.0,Cairo,Yes
+E0105,Mahmoud Saad,Male,HR,Recruiter,2018-08-26,8.3,36500.0,1.0,Cairo,Yes
+E0106,Nour Ibrahim,Female,Sales,Sales Rep,2022-08-15,4.3,16500.0,1.0,Remote,Yes
+E0107,Youssef Saad,Female,HR,Hr Manager,2021-10-22,5.1,11500.0,5.0,Cairo,No
+E0108,Mona Nasser,Male,Finance,Unknown,2018-06-02,8.5,29000.0,1.0,Cairo,Yes
+E0109,Aya Nasser,Female,IT,Sysadmin,2018-08-16,8.3,39500.0,3.0,Cairo,Yes
+E0110,Mona Adel,Male,Operations,Supervisor,2022-03-31,4.7,24431.0,4.0,Cairo,Yes
+E0111,Nour Nasser,Male,Sales,Account Manager,2024-01-31,2.8,14000.0,4.0,Cairo,Yes
+E0112,Dina Zaki,Male,Sales,Unknown,2022-11-06,4.1,38000.0,3.0,Cairo,Yes
+E0113,Heba Fathy,Male,Operations,Unknown,2022-09-22,4.2,23500.0,3.0,Remote,Yes
+E0114,Youssef Hassan,Female,Sales,Account Manager,2019-02-28,7.8,24833.0,5.0,Remote,Yes
+E0115,Hassan Saad,Male,Operations,Supervisor,2018-04-30,8.6,24431.0,5.0,Cairo,Yes
+E0116,Mahmoud Adel,Male,Finance,Accountant,2018-02-27,8.8,9500.0,2.0,Alexandria,No
+E0117,Aya Khaled,Female,HR,Recruiter,2022-04-11,4.6,14000.0,2.0,Remote,Yes
+E0118,Karim Samir,Female,Operations,Coordinator,2022-04-29,4.6,26000.0,3.0,Cairo,No
+E0119,Dina Saad,Male,Operations,Unknown,2021-01-13,5.9,18000.0,1.0,Remote,Yes
+E0120,Karim Adel,Female,Operations,Coordinator,2018-09-21,8.2,32000.0,2.0,Alexandria,Yes
+E0121,Mona Ibrahim,Female,Operations,Coordinator,2018-06-15,8.5,39000.0,1.0,Hurghada,Yes
+E0122,Omar Hassan,Male,HR,Unknown,2021-06-12,5.5,14000.0,2.0,Remote,Yes
+E0123,Aya Samir,Male,Operations,Supervisor,2021-09-04,5.2,33000.0,2.0,Remote,Yes
+E0124,Mona Zaki,Male,Finance,Accountant,2020-10-27,6.1,31500.0,,Hurghada,Yes
+E0125,Omar Fathy,Male,IT,Data Analyst,2019-05-15,7.6,28500.0,,Alexandria,Yes
+E0126,Mahmoud Saad,Male,Sales,Sales Rep,2024-01-23,2.9,30000.0,4.0,Hurghada,Yes
+E0127,Mohamed Hassan,Male,HR,Hr Manager,2020-04-29,6.6,13000.0,2.0,Hurghada,Yes
+E0128,Aya Nasser,Female,Sales,Sales Rep,2018-08-04,8.3,9500.0,4.0,Alexandria,Yes
+E0129,Mona Nasser,Female,HR,Hr Manager,2020-09-18,6.2,31000.0,2.0,Remote,Yes
+E0130,Hassan Fathy,Female,IT,Sysadmin,2021-04-14,5.6,15500.0,2.0,Remote,Yes
+E0131,Youssef Khaled,Female,Finance,Auditor,2022-12-26,3.9,32000.0,5.0,Cairo,No
+E0132,Mohamed Saad,Female,IT,Unknown,2023-01-16,3.9,39500.0,3.0,Remote,Yes
+E0133,Nour Samir,Female,IT,Developer,2020-08-06,6.3,8000.0,,Hurghada,Yes
+E0134,Heba Ibrahim,Male,Finance,Auditor,2022-03-21,4.7,17500.0,3.0,Remote,Yes
+E0135,Youssef Adel,Female,Operations,Supervisor,2019-06-10,7.5,26000.0,5.0,Remote,Yes
+E0136,Mahmoud Fathy,Male,Operations,Supervisor,2019-07-24,7.4,9500.0,3.0,Remote,Yes
+E0137,Hassan Hassan,Female,Finance,Auditor,2020-05-25,6.5,20500.0,1.0,Cairo,Yes
+E0138,Hassan Khaled,Female,HR,Hr Manager,2021-06-24,5.4,37000.0,4.0,Alexandria,Yes
+E0139,Omar Ibrahim,Female,Sales,Sales Rep,2019-03-17,7.7,24833.0,4.0,Alexandria,Yes
+E0140,Heba Samir,Male,Operations,Supervisor,2022-09-09,4.2,29000.0,3.0,Remote,No
+E0141,Salma Saad,Male,Finance,Auditor,2023-07-15,3.4,21000.0,1.0,Hurghada,Yes
+E0142,Youssef Ibrahim,Male,IT,Developer,2021-11-17,5.0,39500.0,3.0,Remote,Yes
+E0143,Nour Ibrahim,Male,Operations,Coordinator,2022-08-04,4.3,19000.0,2.0,Cairo,No
+E0144,Nour Fathy,Female,Sales,Sales Rep,2019-09-18,7.2,17000.0,5.0,Alexandria,Yes
+E0145,Mohamed Hassan,Male,Sales,Account Manager,2020-07-08,6.4,28500.0,1.0,Hurghada,Yes
+E0146,Sara Khaled,Female,Finance,Accountant,2022-03-02,4.8,37500.0,2.0,Hurghada,No
+E0147,Dina Samir,Female,Sales,Sales Rep,2021-11-24,5.0,20000.0,3.0,Remote,Yes
+E0148,Omar Ibrahim,Female,Finance,Auditor,2023-12-22,2.9,22500.0,5.0,Alexandria,Yes
+E0149,Sara Nasser,Female,IT,Data Analyst,2018-02-08,8.8,39500.0,2.0,Hurghada,Yes
+E0150,Salma Adel,Female,Finance,Auditor,2020-05-03,6.6,32000.0,1.0,Cairo,Yes
